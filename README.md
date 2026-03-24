@@ -13,6 +13,11 @@
     * **Proyecto Destacado:** Estrategia integral de mitigación de Phishing.
     * **Entregables:** Infografía corporativa, simulación de ataque y tablero de KPIs (ISO 27001).
     * **Impacto:** Reducción de la superficie de ataque mediante el fortalecimiento de la cultura de seguridad.
+ 
+  * [**Human-Risk-Assessment-AuraMotors**](https://github.com/Andrea-Lira/Human-Risk-Assessment-AuraMotors)
+    * **Proyecto Destacado:** Diagnóstico de vulnerabilidades humanas y Roadmap de remediación.
+    * **Entregables:** Matriz de Riesgos (NIST CSF), Protocolo SOS de respuesta rápida y plan de 90 días para Identidad Digital.
+    * **Impacto:** Optimización del tiempo de respuesta (MTTR) y fortalecimiento del control de acceso lógico mediante la eliminación de cuentas compartidas.
 
 ---
 
